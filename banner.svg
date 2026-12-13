@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+  <title id="t">Romain Wurtz, founder and principal engineer of DigiCoders</title>
+  <defs>
+    <linearGradient id="brand" x1="0" x2="1">
+      <stop offset="0" stop-color="#2962FF"/>
+      <stop offset=".5" stop-color="#651FFF"/>
+      <stop offset="1" stop-color="#EA80FC"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="29.01" y1="151.07" x2="138.63" y2="41.45" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2962FF"/>
+      <stop offset=".57" stop-color="#651FFF"/>
+      <stop offset="1" stop-color="#EA80FC"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="27.19" y1="149.25" x2="91.72" y2="84.73" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2C5BFD"/>
+      <stop offset=".37" stop-color="#2E4CE6"/>
+      <stop offset="1" stop-color="#391491"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="#0D1117"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="80" y="113" font-size="56" font-weight="600" fill="#F0F6FC" letter-spacing="-1">Romain Wurtz</text>
+    <text x="80" y="161" font-size="26" fill="url(#brand)">Founder and principal engineer, DigiCoders</text>
+    <text x="80" y="199" font-size="20" fill="#8B949E">Web platforms. AI solutions. Technical leadership.</text>
+  </g>
+  <rect x="80" y="223" width="160" height="4" rx="2" fill="url(#brand)"/>
+  <g transform="translate(964 60) scale(.9)">
+    <path fill="url(#mark)" d="m91.77 59.32c26.64 0 41.91 14.83 41.91 40.68s-15.28 40.68-41.91 40.68h-25.46v-81.36h25.46m0-31.32h-56.78v118.48c0 14.1 11.43 25.53 25.53 25.53h31.25c44.03 0 73.24-28.6 73.24-72.01s-29.21-72-73.24-72z"/>
+    <path fill="url(#fold)" d="m128.22 122.87c-6.63 11.5-19.12 17.81-36.45 17.81h-25.46v-80.81l-31.32-31.88v118.48c0 14.1 11.43 25.53 25.53 25.53h31.25c8.96 0 17.3-1.19 24.91-3.45 19.81-5.89 26.02-30.95 11.54-45.68z"/>
+  </g>
+</svg>
